@@ -52,3 +52,11 @@ Downloaded from official company sites and their image hosts. Files are stored l
 - `maritime-fusion.webp`: https://cdn.prod.website-files.com/68c1131fd681d647a4af848a/68c122bf9f6eb26d8337cbfd_Opengraph.png
 - `autostep.webp`: https://autostep.ai/images/og-preview.png
 - `invictus.webp`: https://invictuspower.ai/_next/static/immutable/media/hero.27d6z6e0jrai5.jpg
+
+## December 15, 2026 additions
+
+- `lux-foods.webp`: https://www.luxfoods.xyz/images/tomato_stone_no_agar.png
+- `central-blue.webp`: https://www.centralblue.ai/models/spacecraft/helion-isometric-1600.webp
+- `saccade.webp`: https://saccade.health/assets/grandma-headset-2560.webp
+- `helios-intelligence.webp`: https://ppi2a3sn6sbdcuft.public.blob.vercel-storage.com/home/clouds_poster.jpg
+- `ratlog.webp`: https://framerusercontent.com/assets/xPuUtWATDaG4kYygrUdefBh7ow.png
